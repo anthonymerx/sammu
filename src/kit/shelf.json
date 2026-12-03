@@ -1,0 +1,29 @@
+{
+  "officina": "https://antonsoo.github.io/officina/",
+  "self": {
+    "name": "sammu",
+    "label": "Sammu",
+    "description": "Follow an Old Babylonian retuning procedure on nine strings. Retune by ear with isolated partials, hear overtones, learn Akkadian terms, and keep exact pitch histories from a Mesopotamian model.",
+    "url": "https://antonsoo.github.io/sammu/"
+  },
+  "related": [
+    {
+      "name": "grama",
+      "label": "Grama",
+      "description": "Change the starting note, then lower Pa in the Nāṭyaśāstra’s two grāmas. Separate twenty-two counted intervals from assumed pitches; hear both models and read Sanskrit beside complete printed evidence.",
+      "url": "https://antonsoo.github.io/grama/"
+    },
+    {
+      "name": "gonia",
+      "label": "Gonia",
+      "description": "Draw an Ionic scroll with twelve compass centres. Test why meeting the eye does not make a tangent, read Vitruvius’s Latin, and inspect the printed guide and surviving stone. Explore fourteen more architectural experiments.",
+      "url": "https://antonsoo.github.io/gonia/"
+    },
+    {
+      "name": "harmoniai",
+      "label": "Harmoniai",
+      "description": "Compare the pitch of one named Greek string across stated tuning models, hear Greek and modern Dorian from the same starting note, and explore Bharata’s two-vīṇā demonstration.",
+      "url": "https://antonsoo.github.io/harmoniai/"
+    }
+  ]
+}

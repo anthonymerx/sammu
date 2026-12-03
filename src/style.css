@@ -12,20 +12,92 @@
   font-weight: 400;
   font-display: swap;
 }
-:root {
-  font-family: Atkinson, sans-serif;
-  color: #173441;
-  background: #f4f1e9;
-  font-synthesis: none;
-  --ink: #173441;
-  --muted: #4f6269;
-  --rule: #b6c1bd;
+/* Colours are workshop-kit tokens (src/kit/tokens.css), set here for Sammû's two themes. */
+:root,
+[data-theme="light"] {
+  --kit-ground: #f4f1e9;
+  --kit-surface: #f8f5ed;
+  --kit-ink: #173441;
+  --kit-muted: #4f6269;
+  --kit-rule: #b6c1bd;
+  --kit-accent: #a23e26;
+  --kit-accent-ink: #fdf7e9;
+  --kit-positive: #216568;
+  --kit-warning: #963c4b;
+  --kit-focus: #a23e26;
+  --ink: var(--kit-ink);
+  --muted: var(--kit-muted);
+  --rule: var(--kit-rule);
   --rust: #a23e26;
   --teal: #216568;
   --rose: #963c4b;
-  --paper: #f4f1e9;
+  --paper: var(--kit-ground);
   --soft: #e9e9df;
-  --focus: #a23e26;
+  --focus: var(--kit-focus);
+  --hover: #dfe4de;
+  --on-rust: #fdf7e9;
+  --rust-deep: #81321f;
+  --rust-text: #8c311f;
+  --rust-wash: #f0dfd0;
+  --pair: #eeeee4;
+  --pair-hover: #e1e6dc;
+  --string-rule: #c9cebf;
+  --diagnostic: #e9e2da;
+  --companion: #e8e9df;
+  --field: #f8f5ed;
+  --field-rule: #7d9395;
+  --current: #e3e8de;
+  --details: #e6e9df;
+  --route-wash: #e4ebe8;
+  --violet: #713b77;
+  --violet-wash: #e9e3eb;
+  --road: #9caeaa;
+  --strip: #d3d9d3;
+}
+/* Clay at night: the same inks lifted for a dark ground. Screen only, so printing stays on paper. */
+@media screen {
+  [data-theme="dark"] {
+    --kit-ground: #121b1e;
+    --kit-surface: #182429;
+    --kit-ink: #e7e2d4;
+    --kit-muted: #a6b2ae;
+    --kit-rule: #33464b;
+    --kit-accent: #e48a66;
+    --kit-accent-ink: #121b1e;
+    --kit-positive: #6cc0bd;
+    --kit-warning: #e7939f;
+    --kit-focus: #f0a37f;
+    --rust: #e48a66;
+    --teal: #6cc0bd;
+    --rose: #e7939f;
+    --soft: #1b282c;
+    --hover: #1f3035;
+    --on-rust: #121b1e;
+    --rust-deep: #f0a37f;
+    --rust-text: #f0a37f;
+    --rust-wash: #3a2620;
+    --pair: #172328;
+    --pair-hover: #1f3035;
+    --string-rule: #33464b;
+    --diagnostic: #2e2526;
+    --companion: #1b282c;
+    --field: #172328;
+    --field-rule: #5c7377;
+    --current: #1f3035;
+    --details: #172328;
+    --route-wash: #172a2c;
+    --violet: #c59acb;
+    --violet-wash: #2a2130;
+    --road: #4d6266;
+    --strip: #2b3a3e;
+  }
+}
+:root {
+  --kit-font-ui: Atkinson, sans-serif;
+  font-family: Atkinson, sans-serif;
+  color: var(--kit-ink);
+  background: var(--kit-ground);
+  font-synthesis: none;
   line-height: 1.5;
   scroll-behavior: smooth;
 }
@@ -58,7 +130,7 @@ button {
     color 120ms;
 }
 button:hover:not(:disabled) {
-  background: #dfe4de;
+  background: var(--hover);
 }
 button:disabled {
   opacity: 0.5;
@@ -67,17 +139,17 @@ button:disabled {
 .primary {
   background: var(--rust);
   border-color: var(--rust);
-  color: #fdf7e9;
+  color: var(--on-rust);
 }
 .primary:hover:not(:disabled) {
-  background: #81321f;
+  background: var(--rust-deep);
 }
 .secondary {
   border-color: var(--rust);
-  color: #8c311f;
+  color: var(--rust-text);
 }
 .secondary:hover:not(:disabled) {
-  background: #f0dfd0;
+  background: var(--rust-wash);
 }
 a {
   color: inherit;
@@ -245,7 +317,7 @@ small,
   text-align: left;
   min-height: 87px;
   border-color: var(--rule);
-  background: #eeeee4;
+  background: var(--pair);
   padding: 14px;
 }
 .pair-control b {
@@ -269,7 +341,7 @@ small,
   font-size: 0.8rem;
 }
 .pair-control:hover:not(:disabled) {
-  background: #e1e6dc;
+  background: var(--pair-hover);
 }
 .next-label {
   margin-top: 24px;
@@ -363,14 +435,14 @@ small,
   gap: 9px;
   text-align: left;
   border: none;
-  border-bottom: 1px solid #c9cebf;
+  border-bottom: 1px solid var(--string-rule);
   border-radius: 0;
   padding: 10px 3px;
   min-height: 58px;
   font-weight: 400;
 }
 .string-row:hover:not(:disabled) {
-  background: #e1e6dc;
+  background: var(--pair-hover);
 }
 .string-row .number {
   font-family: Noto, serif;
@@ -403,13 +475,13 @@ small,
   margin-left: 2px;
 }
 .string-row.diagnostic {
-  background: #e9e2da;
+  background: var(--diagnostic);
 }
 .string-row.last-changed {
   color: var(--rust);
 }
 .string-row.companion {
-  background: #e8e9df;
+  background: var(--companion);
 }
 .axis-caption {
   font-size: 0.7rem;
@@ -455,8 +527,8 @@ select {
   display: block;
   width: 100%;
   margin-top: 7px;
-  background: #f8f5ed;
-  border: 1px solid #7d9395;
+  background: var(--field);
+  border: 1px solid var(--field-rule);
   border-radius: 2px;
   color: var(--ink);
   padding: 7px 30px 7px 10px;
@@ -597,7 +669,7 @@ th {
   font-size: 0.8rem;
 }
 tbody tr.current {
-  background: #e3e8de;
+  background: var(--current);
 }
 .words-heading,
 .sources-heading {
@@ -631,7 +703,7 @@ dd strong {
   margin-bottom: 9px;
 }
 .model-details {
-  background: #e6e9df;
+  background: var(--details);
   padding: 20px;
   margin-block: 38px 42px;
 }
@@ -1115,7 +1187,7 @@ dd strong {
     padding-block: 20px;
   }
   h1 {
-    font-size: 36px;
+    font-size: calc(36px * var(--kit-text-scale));
   }
   .bench-grid {
     gap: 24px;
@@ -1236,4 +1308,102 @@ dd strong {
 .route-comparison-link {
   margin-top: 22px;
   max-width: 42ch;
+}
+
+/* Workshop kit: the Officina mark and Settings in the masthead; related workshops and the shelf footer below. */
+.masthead {
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+#kit-more {
+  padding-block: 8px 28px;
+}
+#kit-footer {
+  margin-top: 18px;
+}
+/* Phones: the masthead keeps its single row (wordmark, nav, and an icon-only Settings
+   button), so the practice controls stay above the fold; the Officina links stay in the footer. */
+@media (max-width: 760px) {
+  .masthead {
+    flex-wrap: nowrap;
+    column-gap: 8px;
+  }
+  .header-tools .kit-shelf-mark {
+    display: none;
+  }
+  .header-tools .kit-settings-button {
+    min-width: 44px;
+    padding: 0;
+    justify-content: center;
+  }
+  .header-tools .kit-settings-button > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* Diagrams: src/ui draws them with literal colours, which saved files keep. On the page these
+   rules (CSS outranks SVG presentation attributes) let them follow the theme. */
+svg [fill="#173441"] {
+  fill: var(--ink);
+}
+svg [stroke="#173441"] {
+  stroke: var(--ink);
+}
+svg [fill="#f4f1e9"] {
+  fill: var(--paper);
+}
+svg [stroke="#f4f1e9"] {
+  stroke: var(--paper);
+}
+svg [fill="#4f6269"] {
+  fill: var(--muted);
+}
+svg [stroke="#4f6269"] {
+  stroke: var(--muted);
+}
+svg [fill="#65777c"] {
+  fill: var(--muted);
+}
+svg [stroke="#65777c"] {
+  stroke: var(--muted);
+}
+svg [fill="#a23e26"] {
+  fill: var(--rust);
+}
+svg [stroke="#a23e26"] {
+  stroke: var(--rust);
+}
+svg [fill="#216568"] {
+  fill: var(--teal);
+}
+svg [stroke="#216568"] {
+  stroke: var(--teal);
+}
+svg [fill="#713b77"] {
+  fill: var(--violet);
+}
+svg [stroke="#713b77"] {
+  stroke: var(--violet);
+}
+svg [fill="#aab7af"] {
+  fill: var(--road);
+}
+svg [stroke="#aab7af"] {
+  stroke: var(--road);
+}
+svg [fill="#b6c1bd"] {
+  fill: var(--rule);
+}
+svg [stroke="#b6c1bd"] {
+  stroke: var(--rule);
 }

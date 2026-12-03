@@ -3,6 +3,8 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { defineConfig } from "vite";
 import { offlineScript } from "./scripts/offline-template.ts";
+import { workshopKit } from "./src/kit/vite";
+import { kitConfig } from "./src/kit.config";
 import { STUDY_ASSETS } from "./src/study-assets.ts";
 
 const base = "/sammu/";
@@ -58,6 +60,7 @@ export default defineConfig(async ({ command }) => {
     },
     define: { __SAMMU_EDITION__: JSON.stringify(edition) },
     plugins: [
+      workshopKit(kitConfig),
       {
         name: "offline-tuning-workshop",
         apply: "build",

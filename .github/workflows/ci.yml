@@ -22,6 +22,7 @@ jobs:
       - run: npm run verify:practice
       - run: npm run verify:routes
       - run: npx playwright install --with-deps chromium firefox
+      - run: npm run test:kit
       - run: npm run test:browser -- /tmp/sammu-review/browser.json
       - run: python3 -m pip install -r scripts/requirements-audio.txt
       - run: python3 scripts/audio-oracle.py /tmp/sammu-review/browser.json

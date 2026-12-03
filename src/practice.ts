@@ -1,3 +1,5 @@
+import "./kit/tokens.css";
+import "./kit/kit.css";
 import "./style.css";
 import "./practice.css";
 import { wav } from "./core/audio";
@@ -15,6 +17,7 @@ import { parseQuery, queryFor } from "./core/query";
 import { record } from "./core/records";
 import { MAX_MOVES, replay, sequenceOf, tuningAt } from "./core/tuning";
 import { offline } from "./offline";
+import { mountKit } from "./shelf-kit";
 import { actionStrings } from "./ui/diagrams";
 import { html } from "./ui/escape";
 import { saveFile } from "./ui/files";
@@ -23,6 +26,8 @@ import { Player } from "./ui/player";
 import { practiceReading } from "./ui/practice-reading";
 import { study } from "./ui/study";
 import { StudyDownload } from "./ui/study-download";
+
+mountKit();
 
 function element<T extends HTMLElement = HTMLElement>(id: string): T {
   const found = document.getElementById(id);

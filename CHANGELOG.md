@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Settings on every page (the shared workshop kit): Light, Dark ("clay at night") or System theme, text size,
+  diagram label size and reduced motion, kept in this browser and applied before the first paint. Diagrams follow
+  the theme on the page; saved files keep their colours.
+- Link to Officina and to three related workshops, with one shared footer.
 - Embed complete original license terms in bench and practice readings, matching the route reading; preserve exact font notices and noncommercial-use contact offline.
 
 - Open controlled navigations from the verified edition; keep experiments through outages, slow transfers and an activation/navigation race, with bounded retries and an explicit supported-edition reload.

@@ -1,3 +1,5 @@
+import "./kit/tokens.css";
+import "./kit/kit.css";
 import "./style.css";
 import "./routes.css";
 import { parseQuery, queryFor } from "./core/query";
@@ -14,12 +16,15 @@ import {
 } from "./core/routes";
 import { MAX_MOVES, pitch, replay, STRINGS, sequenceOf, TUNINGS, tuningAt } from "./core/tuning";
 import { offline } from "./offline";
+import { mountKit } from "./shelf-kit";
 import { html } from "./ui/escape";
 import { saveFile } from "./ui/files";
 import { Player } from "./ui/player";
 import { routesStudy } from "./ui/routes-study";
 import { routePlot, routeSteps, routeTable } from "./ui/routes-view";
 import { StudyDownload } from "./ui/study-download";
+
+mountKit();
 
 function el<T extends HTMLElement = HTMLElement>(id: string): T {
   const value = document.getElementById(id);

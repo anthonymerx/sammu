@@ -73,16 +73,16 @@
 .route-fork > section {
   border-top: 3px solid;
   padding: 20px 24px 24px;
-  background: #e4ebe8;
+  background: var(--route-wash);
   display: flex;
   flex-direction: column;
 }
 .route-fork .route-a {
-  border-color: #216568;
+  border-color: var(--teal);
 }
 .route-fork .route-b {
-  border-color: #713b77;
-  background: #e9e3eb;
+  border-color: var(--violet);
+  background: var(--violet-wash);
 }
 .road-heading {
   display: flex;
@@ -94,10 +94,10 @@
   font-size: 1.45rem;
 }
 .route-a h3 {
-  color: #216568;
+  color: var(--teal);
 }
 .route-b h3 {
-  color: #713b77;
+  color: var(--violet);
 }
 .route-fork ol {
   margin: 0 0 22px;
@@ -121,7 +121,7 @@
   padding-block: 20px;
 }
 .road-end {
-  border-top: 1px solid #9caeaa;
+  border-top: 1px solid var(--road);
   padding-top: 15px;
   margin-top: 8px;
 }
@@ -175,7 +175,7 @@
   cursor: pointer;
 }
 .route-listening input {
-  accent-color: #713b77;
+  accent-color: var(--violet);
   width: 18px;
   height: 18px;
   flex-shrink: 0;
@@ -191,11 +191,11 @@
   font-size: 0.84rem;
 }
 .a-key {
-  color: #216568;
+  color: var(--teal);
   font-weight: 650;
 }
 .b-key {
-  color: #713b77;
+  color: var(--violet);
   font-weight: 650;
 }
 .pitch-axis {
@@ -214,7 +214,7 @@
   gap: 8px;
   align-items: center;
   padding-block: 5px;
-  border-bottom: 1px solid #d3d9d3;
+  border-bottom: 1px solid var(--strip);
 }
 .pitch-strip svg {
   width: 100%;

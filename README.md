@@ -43,6 +43,14 @@ The network follows the scholarly reconstruction; its pitches, timbre and
 transposition are explicitly modern. This room adds a controlled comparison to
 the existing cycle, not a claim to recover ancient absolute pitch.
 
+## Settings
+
+Every page has a Settings button: theme (System, Light, or a dark "clay at night"), text size, diagram label size
+and motion. Choices are kept in this browser only and apply before the page is drawn; saved readings and SVG keep
+their light colours. Settings and the shelf links come from the workshop kit shared by the Officina workshops,
+vendored in `src/kit/` under its own MIT licence (`src/kit/LICENSE`); `npm run kit:check` fails if that copy is
+edited by hand.
+
 ## Start locally
 
 Requires Node.js 24 or later.

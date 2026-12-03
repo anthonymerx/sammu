@@ -1,3 +1,5 @@
+import "./kit/tokens.css";
+import "./kit/kit.css";
 import "./style.css";
 import { CLAUSES, MODEL_STATEMENT, SOURCES, WORDS } from "./content";
 import {
@@ -33,6 +35,7 @@ import {
   tuningAt,
 } from "./core/tuning";
 import { offline } from "./offline";
+import { mountKit } from "./shelf-kit";
 import {
   actionStrings,
   cycleDiagram,
@@ -46,6 +49,8 @@ import { saveFile } from "./ui/files";
 import { Player } from "./ui/player";
 import { study } from "./ui/study";
 import { StudyDownload } from "./ui/study-download";
+
+mountKit();
 
 function element<T extends HTMLElement = HTMLElement>(id: string): T {
   const found = document.getElementById(id);
