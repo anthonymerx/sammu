@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8"><script>(function (c, w) {var d = w.document.documentElement, s = null, has = Object.prototype.hasOwnProperty;try { s = JSON.parse(w.localStorage.getItem(c.k)); } catch (e) {}if (!s || typeof s !== "object" || Array.isArray(s)) s = {};function q(m) { try { return w.matchMedia(m).matches; } catch (e) { return false; } }function step(v) { return typeof v === "number" && v % 1 === 0 && v >= 0 && v < c.n ? v : c.s; }var theme = typeof s.theme === "string" && has.call(c.t, s.theme) ? s.theme : q("(prefers-color-scheme: dark)") ? "dark" : "light";var hidden = [], i, k, n;if (Array.isArray(s.hidden)) for (i = 0; i < c.a.length; i++) if (c.l.indexOf(c.a[i]) >= 0 && s.hidden.indexOf(c.a[i]) >= 0) hidden.push(c.a[i]);if (c.l.length && hidden.length >= c.l.length) hidden = [];var a = {"data-theme": theme,"data-scheme": c.t[theme],"data-motion": s.motion === "full" || s.motion === "reduced" ? s.motion : q("(prefers-reduced-motion: reduce)") ? "reduced" : "full","data-kit-text": String(step(s.text)),"data-kit-labels": String(step(s.labels)),"data-kit-hide": hidden.length ? hidden.join(" ") : null,"data-kit-typeface": c.f && s.typeface === "alternative" ? "alternative" : null};var o = s.options && typeof s.options === "object" && !Array.isArray(s.options) ? s.options : {};for (k in c.o) if (has.call(c.o, k)) a["data-opt-" + k] = String(c.o[k].indexOf(o[k]) >= 0 ? o[k] : c.d[k]);for (n in a) if (has.call(a, n)) { if (a[n] === null) d.removeAttribute(n); else d.setAttribute(n, a[n]); }})({"k":"officina:sammu:settings:v1","t":{"light":"light","dark":"dark"},"a":["original","transliteration","translation"],"l":[],"f":false,"n":4,"s":1,"o":{},"d":{}}, window);</script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#173441">
     <meta
@@ -10,13 +10,13 @@
     >
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+      content="default-src 'self'; script-src 'self' 'sha256-0vrkRdhHZjPZOFhu+VOyUCFBAxPA1JvOw5A367jQhfs='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
     >
     <link rel="icon" href="/sammu/favicon.svg" type="image/svg+xml">
     <title>Sammû · Find the alignment by ear</title>
-    <script type="module" crossorigin src="/sammu/assets/practice-tqQSZd5E.js"></script>
-    <link rel="modulepreload" crossorigin href="/sammu/assets/study-download-Bqb1aSU0.js">
-    <link rel="stylesheet" crossorigin href="/sammu/assets/study-download-DFBtWXLd.css">
+    <script type="module" crossorigin src="/sammu/assets/practice-DMX8CP3E.js"></script>
+    <link rel="modulepreload" crossorigin href="/sammu/assets/study-download-B4vqZ-k5.js">
+    <link rel="stylesheet" crossorigin href="/sammu/assets/study-download-Crw_3OeY.css">
     <link rel="stylesheet" crossorigin href="/sammu/assets/practice-CC_8shvY.css">
   </head>
   <body>
@@ -27,6 +27,10 @@
         <a id="return-top" href="./#bench">Back to the exact tuning</a
         ><a id="source-link" href="./#evidence">Read the evidence</a>
       </nav>
+      <div class="header-tools">
+        <div id="kit-mark"></div>
+        <div id="kit-settings"></div>
+      </div>
     </header>
     <main class="practice-page">
       <div class="practice-intro wrap">
@@ -201,6 +205,7 @@
       </section>
     </main>
     <footer class="wrap footer">
+      <section id="kit-more"></section>
       <p>
         Original modern listening exercise within Sammû’s fourths-and-fifths realization. Source
         terms and exact ratios remain distinct.
@@ -210,6 +215,7 @@
         ><a href="https://github.com/antonsoo/sammu/blob/main/docs/sources.md">Source ledger</a>
       </div>
       <small id="edition"></small>
+      <section id="kit-footer"></section>
     </footer>
     <noscript
       ><p class="wrap">
