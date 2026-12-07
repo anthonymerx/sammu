@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
-const base = process.argv[2] ?? "https://antonsoo.github.io/sammu/";
+const base = process.argv[2] ?? "https://anthonymerx.github.io/sammu/";
 const output = path.resolve(process.argv[3] ?? "/tmp/sammu-publication/bytes.json");
 const directory = path.resolve(process.argv[4] ?? "dist");
 const files = [];

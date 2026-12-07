@@ -19,7 +19,7 @@ export function mountKit(): void {
   // No PRAVIEL line: PRAVIEL does not teach Akkadian.
   mountFooter(slot("kit-footer"), shelf, {
     licence: "PolyForm Noncommercial 1.0.0",
-    repository: "https://github.com/antonsoo/sammu",
-    sources: "https://github.com/antonsoo/sammu/blob/main/docs/sources.md",
+    repository: "https://github.com/anthonymerx/sammu",
+    sources: "https://github.com/anthonymerx/sammu/blob/main/docs/sources.md",
   });
 }

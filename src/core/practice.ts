@@ -176,7 +176,7 @@ export function practiceQuery(session: Session, practice: Practice): string {
 }
 
 export function practiceLink(session: Session, practice: Practice): string {
-  return `https://antonsoo.github.io/sammu/practice.html${practiceQuery(session, practice)}#practice`;
+  return `https://anthonymerx.github.io/sammu/practice.html${practiceQuery(session, practice)}#practice`;
 }
 
 export function applyPractice(session: Session, practice: Practice): string {

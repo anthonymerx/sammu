@@ -10,7 +10,7 @@ import { chromium, firefox } from "playwright";
 // TLS stays end-to-end. The proxy forwards the actual public origin while
 // online, then destroys its tunnels and refuses new connections. No browser
 // offline emulation, route fulfillment, certificate bypass or local app server.
-const base = "https://antonsoo.github.io/sammu/";
+const base = "https://anthonymerx.github.io/sammu/";
 const directory = path.resolve(process.argv[2] ?? "/tmp/claude-1000/sammu-public-outage");
 await mkdir(directory, { recursive: true });
 const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
@@ -48,12 +48,12 @@ function disconnect() {
 const server = createServer((_request, response) => response.writeHead(502).end());
 server.on("connection", track);
 server.on("connect", (request, client, head) => {
-  if (blocked || request.url !== "antonsoo.github.io:443") {
-    if (request.url === "antonsoo.github.io:443") refused++;
+  if (blocked || request.url !== "anthonymerx.github.io:443") {
+    if (request.url === "anthonymerx.github.io:443") refused++;
     client.end("HTTP/1.1 502 Bad Gateway\r\nConnection: close\r\n\r\n");
     return;
   }
-  const remote = track(connect({ host: "antonsoo.github.io", port: 443 }));
+  const remote = track(connect({ host: "anthonymerx.github.io", port: 443 }));
   remote.setTimeout(30000, () => remote.destroy());
   remote.on("error", () => client.destroy());
   remote.on("close", () => client.destroy());

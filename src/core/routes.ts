@@ -191,7 +191,7 @@ export function routeRecord(
       bMultiplier: ratioText(listening.aligned ? divide(ONE, comparison.displacement) : ONE),
     },
     sound: routePlan(comparison, listening),
-    reopen: `https://antonsoo.github.io/sammu/routes.html${routeQuery(comparison, listening)}`,
+    reopen: `https://anthonymerx.github.io/sammu/routes.html${routeQuery(comparison, listening)}`,
   };
 }
 

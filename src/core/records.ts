@@ -6,7 +6,7 @@ import { cents, divide, ratioText } from "./rational";
 import { frequency, pitch, type Session, STRINGS, sequenceOf, tuningAt } from "./tuning";
 
 export const experimentLink = (session: Session): string =>
-  `https://antonsoo.github.io/sammu/${queryFor(session.settings, sequenceOf(session))}#bench`;
+  `https://anthonymerx.github.io/sammu/${queryFor(session.settings, sequenceOf(session))}#bench`;
 
 export function snapshots(session: Session) {
   return [session.initial, ...session.moves.map((move) => move.after)].map((state, step) => ({

@@ -3,21 +3,21 @@
 **Follow an ancient Mesopotamian retuning procedure, one string at a time.**
 
 [![PolyForm Noncommercial license](https://img.shields.io/badge/license-PolyForm%20Noncommercial-173441)](LICENSE)
-[![Live workshop](https://img.shields.io/badge/listen-live-a23e26)](https://antonsoo.github.io/sammu/)
+[![Live workshop](https://img.shields.io/badge/listen-live-a23e26)](https://anthonymerx.github.io/sammu/)
 
 A tuning name tells you how strings relate; it does not fix their absolute pitches. Sammû makes that distinction audible. Test a pair, loosen or tighten the prescribed string, compare the **same pair** before and after, and follow the reconstructed seven-tuning procedure from Old Babylonian manuscripts found at Ur.
 
 ![The Sammû tuning bench after loosening string 2 and its companion 9](docs/assets/retuning-desktop.png)
 
-[Open the workshop](https://antonsoo.github.io/sammu/) · [Try seven loosening steps](https://antonsoo.github.io/sammu/?start=isartum&a=440&companions=octave&sound=plucked&moves=LLLLLLL#cycle) · [Sources and interpretation](docs/sources.md)
+[Open the workshop](https://anthonymerx.github.io/sammu/) · [Try seven loosening steps](https://anthonymerx.github.io/sammu/?start=isartum&a=440&companions=octave&sound=plucked&moves=LLLLLLL#cycle) · [Sources and interpretation](docs/sources.md)
 
-[Practice retuning by ear](https://antonsoo.github.io/sammu/practice.html): adjust the prescribed string while listening, then reveal the two partials that the model brings into alignment. Your tentative setting stays separate from the exact tuning. Keep the sound running as you move the slider or use the keyboard; switch to isolated partials without restarting. A fixed before/after comparison and a separately played model reference remain available. It does not assign a hearing score.
+[Practice retuning by ear](https://anthonymerx.github.io/sammu/practice.html): adjust the prescribed string while listening, then reveal the two partials that the model brings into alignment. Your tentative setting stays separate from the exact tuning. Keep the sound running as you move the slider or use the keyboard; switch to isolated partials without restarting. A fixed before/after comparison and a separately played model reference remain available. It does not assign a hearing score.
 
 The [navigation and transfer audit](docs/navigation-transfer-review.md) checks saved lessons against maintenance pages, stalled bodies, slow first installs and portable-reading failures. The [earlier audio audit](docs/audit.md) records interruption and output checks. Source, build and public delivery remain separate claims.
 
 ## Take both roads to the same tuning
 
-The [route comparison](https://antonsoo.github.io/sammu/routes.html) forks your
+The [route comparison](https://anthonymerx.github.io/sammu/routes.html) forks your
 actual bench pitches. Follow loosening in one branch and tightening in the other,
 then hear the same physical string in both endpoints. Both reach the same name;
 in this exact realization, every B pitch is **2187/2048 times A**, or about
@@ -56,7 +56,7 @@ edited by hand.
 Requires Node.js 24 or later.
 
 ```sh
-git clone https://github.com/antonsoo/sammu.git
+git clone https://github.com/anthonymerx/sammu.git
 cd sammu
 npm ci && npm run dev
 ```
@@ -189,6 +189,6 @@ Please preserve the distinction between source text, scholarly reconstruction an
 
 ## License
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`9f04dbf`](https://github.com/antonsoo/sammu/tree/9f04dbf) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`9f04dbf`](https://github.com/anthonymerx/sammu/tree/9f04dbf) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 Original code, diagrams and synthesis: [PolyForm Noncommercial 1.0.0](LICENSE), © 2026 Anthony Mercer. Self-hosted fonts: SIL Open Font License 1.1, with notices in `public/fonts/` and in exported studies. Modern scholarship, photographs and recordings linked by the app retain their respective rights.
