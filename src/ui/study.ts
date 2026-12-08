@@ -163,7 +163,7 @@ ${CLAUSES.map((clause) => `<article class="study-clause"><h3 lang="akk-Latn">${h
 <pre>${html(license)}</pre>
 </details>
 </main>
-<footer>Original code, diagrams and synthesis © 2026 Anthony Mercer · PolyForm Noncommercial 1.0.0. Free for noncommercial use; commercial use needs permission from anthony@praviel.com. Source articles and photographs are linked, not redistributed. Edition ${html(edition)}.</footer>
+<footer>Original code, diagrams and synthesis © 2026-2027 Anthony Mercer · PolyForm Noncommercial 1.0.0. Free for noncommercial use; commercial use needs permission from anthony@praviel.com. Source articles and photographs are linked, not redistributed. Edition ${html(edition)}.</footer>
 </body>
 </html>`;
 }

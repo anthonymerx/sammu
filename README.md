@@ -128,6 +128,8 @@ The instrument’s precise identification is uncertain. The two companion-string
 
 ## Hear the beats settle
 
+[Reopen the saved 110-cent listening practice](https://anthonymerx.github.io/sammu/practice.html?start=isartum&a=440&companions=octave&sound=sine&moves=LL&turn=L&cents=110&listen=partials&reveal=1#practice).
+
 In the practice room, start with `moves=LL&listen=partials&cents=110`. Press
 **Listen while adjusting**. Shift + right arrow moves one cent at a time;
 ordinary arrows move a tenth. Try 110, 112, 114 and 120 cents. The beat speed
@@ -191,4 +193,4 @@ Please preserve the distinction between source text, scholarly reconstruction an
 
 New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`9f04dbf`](https://github.com/anthonymerx/sammu/tree/9f04dbf) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
-Original code, diagrams and synthesis: [PolyForm Noncommercial 1.0.0](LICENSE), © 2026 Anthony Mercer. Self-hosted fonts: SIL Open Font License 1.1, with notices in `public/fonts/` and in exported studies. Modern scholarship, photographs and recordings linked by the app retain their respective rights.
+Original code, diagrams and synthesis: [PolyForm Noncommercial 1.0.0](LICENSE), © 2026-2027 Anthony Mercer. Self-hosted fonts: SIL Open Font License 1.1, with notices in `public/fonts/` and in exported studies. Modern scholarship, photographs and recordings linked by the app retain their respective rights.

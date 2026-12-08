@@ -227,7 +227,7 @@ export function routeWav(
 ): Uint8Array<ArrayBuffer> {
   const pcm = wav(routePlan(comparison, listening));
   const notice = new TextEncoder().encode(
-    "Copyright (c) 2026 Anthony Mercer. PolyForm Noncommercial 1.0.0: https://polyformproject.org/licenses/noncommercial/1.0.0/ . Modern synthetic tuning realization.\0",
+    "Copyright (c) 2026-2027 Anthony Mercer. PolyForm Noncommercial 1.0.0: https://polyformproject.org/licenses/noncommercial/1.0.0/ . Modern synthetic tuning realization.\0",
   );
   const padded = notice.length + (notice.length % 2);
   const result = new Uint8Array(pcm.length + 20 + padded);
